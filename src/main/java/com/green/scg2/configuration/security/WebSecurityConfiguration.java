@@ -68,7 +68,7 @@ public class WebSecurityConfiguration {
 
     }
 
-    //https://gose-kose.tistory.com/27
+    // https://gose-kose.tistory.com/27
     private static class StatelessWebSessionSecurityContextRepository implements ServerSecurityContextRepository {
 
         private static final Mono<SecurityContext> EMPTY_CONTEXT = Mono.empty();
